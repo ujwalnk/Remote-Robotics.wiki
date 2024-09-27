@@ -1,5 +1,15 @@
 # Functions
 
+## `dump(value)`
+
+Print the value to the dashboard console, should be used in place of python default print. Can be used for debugging purposes, does not have the default attributes of the python print function
+
+**Parameters:**
+- `value` (str): String to be printed, any other datatype must be typecasted to str. Incase of other  datatypes, it will be typecasted by default, resulting in unexpected print outputs
+
+> [!WARNING]
+> `print()` tty outputs will not be visible on the dashboard console, and script will not be executed if print is used
+
 ## `set_speed(right_speed, left_speed)`
 
 Sets the speed of the motors.
