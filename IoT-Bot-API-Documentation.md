@@ -82,3 +82,11 @@ Gets the encoder pulse count.
 
 > [!WARNING]
 > Count reliable until $2,14,74,83,647$
+
+
+## `ping()`
+
+User code must ping the host once every 10 seconds to reset the watchdog. User program will be terminated when the watchdog resets on reaching 10 seconds.
+
+> [!WARNING]
+> Your program has to keep calling this function repteadly in a loop in between your code & logic to ensure it's running, once every ~8 seconds, to ensure program doesn't terminate due to minor delay in function calls.
